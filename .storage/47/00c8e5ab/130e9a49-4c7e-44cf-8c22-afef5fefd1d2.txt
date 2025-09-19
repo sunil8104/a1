@@ -1,0 +1,37 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2573 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.08 kB │ gzip:   0.50 kB
+dist/assets/index-DlmMlb1z.css   88.59 kB │ gzip:  14.30 kB
+dist/assets/index-URezVX5J.js   620.68 kB │ gzip: 172.95 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 8.50s
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 15 modules transformed.
+x Build failed in 1.77s
+error during build:
+Could not resolve "./pages/WeddingPlanning" from "src/App.tsx"
+file: /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/src/App.tsx
+    at getRollupError (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/parseAst.js:401:41)
+    at error (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/parseAst.js:397:42)
+    at ModuleLoader.handleInvalidResolvedId (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:21534:24)
+    at file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:21494:26
+ ELIFECYCLE  Command failed with exit code 1.

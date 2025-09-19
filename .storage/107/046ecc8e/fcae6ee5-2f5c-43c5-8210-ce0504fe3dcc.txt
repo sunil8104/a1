@@ -1,0 +1,1 @@
+$ find . -name "*.tsx" -o -name "*.jsx" | grep -i landing

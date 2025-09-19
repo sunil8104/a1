@@ -1,0 +1,9 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm add recharts
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 178, reused 178, downloaded 0, added 0
+Progress: resolved 481, reused 407, downloaded 0, added 0
+ WARN  1 deprecated subdependencies found: rollup-plugin-terser@7.0.2
+Already up to date
+Progress: resolved 492, reused 417, downloaded 0, added 0, done
+
+Done in 5.2s

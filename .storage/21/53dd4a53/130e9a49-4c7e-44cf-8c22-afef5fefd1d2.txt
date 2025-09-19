@@ -1,0 +1,69 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/pages/
+total 836
+drwxrwxr-x  16 root root 118784 Aug 28 01:36 .
+drwxrwxr-x 104 root root 655360 Aug 28 01:36 ..
+-rw-rw-r--   1 root root   7975 Aug 28 01:36 Bookings.tsx
+-rw-rw-r--   1 root root   2012 Aug 28 01:36 Categories.tsx
+-rw-rw-r--   1 root root   5492 Aug 28 01:36 CateringPage.tsx
+-rw-rw-r--   1 root root   1022 Aug 28 01:36 Dashboard.tsx
+-rw-rw-r--   1 root root   6463 Aug 28 01:36 Explore.tsx
+-rw-rw-r--   1 root root   9254 Aug 28 01:36 FreelancersPage.tsx
+-rw-rw-r--   1 root root  10207 Sep  3 08:00 Home.tsx
+-rw-rw-r--   1 root root    583 Aug 28 01:36 Index.tsx
+-rw-rw-r--   1 root root    921 Aug 28 01:36 NotFound.tsx
+-rw-rw-r--   1 root root   6566 Aug 28 01:36 Notifications.tsx
+-rw-rw-r--   1 root root   6135 Aug 28 01:36 Profile.tsx
+-rw-rw-r--   1 root root   8790 Aug 28 01:36 Settings.tsx
+-rw-rw-r--   1 root root   8318 Aug 28 01:36 VendorDetails.tsx
+-rw-rw-r--   1 root root   5446 Aug 28 01:36 VenuesPage.tsx
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/pages/
+
+total 836
+drwxrwxr-x  16 root root 118784 Aug 28 01:36 .
+drwxrwxr-x 104 root root 655360 Aug 28 01:36 ..
+-rw-rw-r--   1 root root   7975 Aug 28 01:36 Bookings.tsx
+-rw-rw-r--   1 root root   2012 Aug 28 01:36 Categories.tsx
+-rw-rw-r--   1 root root   5492 Aug 28 01:36 CateringPage.tsx
+-rw-rw-r--   1 root root   1022 Aug 28 01:36 Dashboard.tsx
+-rw-rw-r--   1 root root   6463 Aug 28 01:36 Explore.tsx
+-rw-rw-r--   1 root root   9254 Aug 28 01:36 FreelancersPage.tsx
+-rw-rw-r--   1 root root  10207 Sep  3 08:00 Home.tsx
+-rw-rw-r--   1 root root    583 Aug 28 01:36 Index.tsx
+-rw-rw-r--   1 root root    921 Aug 28 01:36 NotFound.tsx
+-rw-rw-r--   1 root root   6566 Aug 28 01:36 Notifications.tsx
+-rw-rw-r--   1 root root   6135 Aug 28 01:36 Profile.tsx
+-rw-rw-r--   1 root root   8790 Aug 28 01:36 Settings.tsx
+-rw-rw-r--   1 root root   8318 Aug 28 01:36 VendorDetails.tsx
+-rw-rw-r--   1 root root   5446 Aug 28 01:36 VenuesPage.tsx
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2569 modules transformed.
+x Build failed in 5.18s
+error during build:
+src/components/client/EnhancedClientDashboard.tsx (13:9): "mockVendors" is not exported by "src/data/mockData.ts", imported by "src/components/client/EnhancedClientDashboard.tsx".
+file: /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/src/components/client/EnhancedClientDashboard.tsx:13:9
+
+11: import EnhancedVendorCard from './EnhancedVendorCard';
+12: import SearchFilters from './SearchFilters';
+13: import { mockVendors, mockBookings } from '@/data/mockData';
+             ^
+14: import { SearchFilters as SearchFiltersType, Vendor, VendorCategory } from '@/types';
+15: import { toast } from 'sonner';
+
+    at getRollupError (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/parseAst.js:401:41)
+    at error (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/parseAst.js:397:42)
+    at Module.error (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:16915:16)
+    at Module.traceVariable (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:17367:29)
+    at ModuleScope.findVariable (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:15037:39)
+    at ReturnValueScope.findVariable (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:5626:38)
+    at FunctionBodyScope.findVariable (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:5626:38)
+    at ReturnValueScope.findVariable (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:5626:38)
+    at FunctionBodyScope.findVariable (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:5626:38)
+    at MemberExpression.bind (file:///data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/rollup@4.50.0/node_modules/rollup/dist/es/shared/node-entry.js:7330:49)
+ ELIFECYCLE  Command failed with exit code 1.

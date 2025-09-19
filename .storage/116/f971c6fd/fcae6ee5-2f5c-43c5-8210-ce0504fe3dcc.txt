@@ -1,0 +1,19 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2584 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.08 kB │ gzip:   0.50 kB
+dist/assets/index-CgtBfFM-.css   93.97 kB │ gzip:  15.08 kB
+dist/assets/index-DxgHRKFK.js   763.87 kB │ gzip: 195.99 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 7.28s

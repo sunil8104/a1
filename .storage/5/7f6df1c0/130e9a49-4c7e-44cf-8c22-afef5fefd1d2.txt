@@ -1,0 +1,26 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pwd && ls -la
+/data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+total 3269
+drwxrwxr-x 124 root root  729088 Sep  3 07:51 .
+drwxr-xr-x 405 root root 1933312 Sep  3 07:53 ..
+-rw-rw-r--   1 root root     253 Aug 28 01:36 .gitignore
+drwxrwxr-x   3 root root    8192 Aug 28 01:36 .mgx
+-rw-rw-r--   1 root root    1138 Aug 28 01:36 README.md
+-rw-rw-r--   1 root root     414 Aug 28 01:36 components.json
+-rw-rw-r--   1 root root     789 Aug 28 01:36 eslint.config.js
+-rw-rw-r--   1 root root     987 Aug 28 01:36 index.html
+drwxr-xr-x   2 root root    4096 Sep  3 07:51 node_modules
+-rw-rw-r--   1 root root    2817 Aug 28 01:36 package.json
+-rw-rw-r--   1 root root      80 Aug 28 01:36 postcss.config.js
+drwxrwxr-x   4 root root   12288 Aug 28 01:36 public
+drwxrwxr-x 103 root root  643072 Aug 28 01:36 src
+-rw-rw-r--   1 root root    2836 Aug 28 01:36 tailwind.config.ts
+-rw-rw-r--   1 root root     818 Aug 28 01:36 template_config.json
+-rw-rw-r--   1 root root    1691 Aug 28 01:36 todo.md
+-rw-rw-r--   1 root root     652 Aug 28 01:36 tsconfig.app.json
+-rw-rw-r--   1 root root     381 Aug 28 01:36 tsconfig.json
+-rw-rw-r--   1 root root     481 Aug 28 01:36 tsconfig.node.json
+-rw-rw-r--   1 root root     430 Aug 28 01:36 vite.config.ts
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && rm -rf node_modules package-lock.json pnpm-lock.yaml
+
+rm: cannot remove 'node_modules': Device or resource busy

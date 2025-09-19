@@ -1,0 +1,29 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm add recharts
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 178, reused 178, downloaded 0, added 0
+Progress: resolved 481, reused 407, downloaded 0, added 0
+ WARN  1 deprecated subdependencies found: rollup-plugin-terser@7.0.2
+Already up to date
+Progress: resolved 492, reused 417, downloaded 0, added 0, done
+
+Done in 5.2s
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 3378 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     1.08 kB │ gzip:   0.50 kB
+dist/assets/index-BmLtO94z.css     99.67 kB │ gzip:  15.52 kB
+dist/assets/index-Wo5fYvlS.js   1,194.93 kB │ gzip: 312.41 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 10.44s

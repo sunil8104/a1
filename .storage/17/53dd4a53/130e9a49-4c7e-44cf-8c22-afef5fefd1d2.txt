@@ -1,0 +1,37 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/pages/
+total 836
+drwxrwxr-x  16 root root 118784 Aug 28 01:36 .
+drwxrwxr-x 104 root root 655360 Aug 28 01:36 ..
+-rw-rw-r--   1 root root   7975 Aug 28 01:36 Bookings.tsx
+-rw-rw-r--   1 root root   2012 Aug 28 01:36 Categories.tsx
+-rw-rw-r--   1 root root   5492 Aug 28 01:36 CateringPage.tsx
+-rw-rw-r--   1 root root   1022 Aug 28 01:36 Dashboard.tsx
+-rw-rw-r--   1 root root   6463 Aug 28 01:36 Explore.tsx
+-rw-rw-r--   1 root root   9254 Aug 28 01:36 FreelancersPage.tsx
+-rw-rw-r--   1 root root  10207 Sep  3 08:00 Home.tsx
+-rw-rw-r--   1 root root    583 Aug 28 01:36 Index.tsx
+-rw-rw-r--   1 root root    921 Aug 28 01:36 NotFound.tsx
+-rw-rw-r--   1 root root   6566 Aug 28 01:36 Notifications.tsx
+-rw-rw-r--   1 root root   6135 Aug 28 01:36 Profile.tsx
+-rw-rw-r--   1 root root   8790 Aug 28 01:36 Settings.tsx
+-rw-rw-r--   1 root root   8318 Aug 28 01:36 VendorDetails.tsx
+-rw-rw-r--   1 root root   5446 Aug 28 01:36 VenuesPage.tsx
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/pages/
+
+total 836
+drwxrwxr-x  16 root root 118784 Aug 28 01:36 .
+drwxrwxr-x 104 root root 655360 Aug 28 01:36 ..
+-rw-rw-r--   1 root root   7975 Aug 28 01:36 Bookings.tsx
+-rw-rw-r--   1 root root   2012 Aug 28 01:36 Categories.tsx
+-rw-rw-r--   1 root root   5492 Aug 28 01:36 CateringPage.tsx
+-rw-rw-r--   1 root root   1022 Aug 28 01:36 Dashboard.tsx
+-rw-rw-r--   1 root root   6463 Aug 28 01:36 Explore.tsx
+-rw-rw-r--   1 root root   9254 Aug 28 01:36 FreelancersPage.tsx
+-rw-rw-r--   1 root root  10207 Sep  3 08:00 Home.tsx
+-rw-rw-r--   1 root root    583 Aug 28 01:36 Index.tsx
+-rw-rw-r--   1 root root    921 Aug 28 01:36 NotFound.tsx
+-rw-rw-r--   1 root root   6566 Aug 28 01:36 Notifications.tsx
+-rw-rw-r--   1 root root   6135 Aug 28 01:36 Profile.tsx
+-rw-rw-r--   1 root root   8790 Aug 28 01:36 Settings.tsx
+-rw-rw-r--   1 root root   8318 Aug 28 01:36 VendorDetails.tsx
+-rw-rw-r--   1 root root   5446 Aug 28 01:36 VenuesPage.tsx

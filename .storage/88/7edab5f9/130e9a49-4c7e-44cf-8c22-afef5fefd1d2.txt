@@ -1,0 +1,5 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/pages/ | grep -i analytics
+-rw-r--r--   1 root root   28393 Sep 14 10:22 AdvancedAnalytics.tsx
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/components/ | grep -i analytics
+
+-rw-r--r--   1 root root   32053 Sep 14 10:21 AnalyticsDashboard.tsx

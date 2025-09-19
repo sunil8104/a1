@@ -1,0 +1,30 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm add @radix-ui/react-slider
+Progress: resolved 0, reused 1, downloaded 0, added 0
+Progress: resolved 49, reused 49, downloaded 0, added 0
+Progress: resolved 250, reused 250, downloaded 0, added 0
+ WARN  1 deprecated subdependencies found: rollup-plugin-terser@7.0.2
+Progress: resolved 492, reused 417, downloaded 0, added 0
+Already up to date
+Progress: resolved 492, reused 417, downloaded 0, added 0, done
+
+Done in 5.3s
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2579 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.08 kB │ gzip:   0.50 kB
+dist/assets/index-E30zgtBQ.css   99.01 kB │ gzip:  15.45 kB
+dist/assets/index-D7kcHGNf.js   730.51 kB │ gzip: 192.45 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 7.88s

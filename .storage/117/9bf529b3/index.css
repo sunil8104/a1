@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Wedding-inspired color palette */
+    --blush-pink: #F8D7DA;
+    --ivory-white: #FFFDF6;
+    --gold: #C9A66B;
+    --sage-green: #A3B18A;
+    --deep-maroon: #6A1E1E;
+    
+    /* Semantic colors */
+    --background: var(--ivory-white);
+    --foreground: #2D2D2D;
+    --card: #FFFFFF;
+    --card-foreground: #2D2D2D;
+    --popover: #FFFFFF;
+    --popover-foreground: #2D2D2D;
+    --primary: var(--gold);
+    --primary-foreground: #FFFFFF;
+    --secondary: var(--blush-pink);
+    --secondary-foreground: var(--deep-maroon);
+    --muted: #F5F5F5;
+    --muted-foreground: #6B7280;
+    --accent: var(--sage-green);
+    --accent-foreground: #FFFFFF;
+    --destructive: #DC2626;
+    --destructive-foreground: #FFFFFF;
+    --border: #E5E7EB;
+    --input: #FFFFFF;
+    --ring: var(--gold);
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-body;
+    font-family: 'Lato', sans-serif;
+    background-color: var(--ivory-white);
+  }
+  
+  /* Typography Classes */
+  .font-heading {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .font-body {
+    font-family: 'Lato', sans-serif;
+  }
+  
+  .font-script {
+    font-family: 'Great Vibes', cursive;
+  }
+  
+  /* Custom wedding-themed classes */
+  .wedding-gradient {
+    background: linear-gradient(135deg, var(--blush-pink) 0%, var(--ivory-white) 50%, var(--sage-green) 100%);
+  }
+  
+  .gold-gradient {
+    background: linear-gradient(135deg, var(--gold) 0%, #D4B87A 100%);
+  }
+  
+  .maroon-gradient {
+    background: linear-gradient(135deg, var(--deep-maroon) 0%, #8B2C2C 100%);
+  }
+  
+  .elegant-shadow {
+    box-shadow: 0 4px 20px rgba(201, 166, 107, 0.15);
+  }
+  
+  .wedding-border {
+    border: 2px solid var(--gold);
+  }
+}
+
+/* Custom component styles */
+.btn-primary {
+  @apply bg-gold hover:bg-gold/90 text-white font-medium;
+}
+
+.btn-secondary {
+  @apply bg-blush-pink hover:bg-blush-pink/80 text-deep-maroon font-medium;
+}
+
+.card-wedding {
+  @apply bg-white border-2 border-gold/20 rounded-lg elegant-shadow;
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.text-maroon {
+  color: var(--deep-maroon);
+}
+
+.text-sage {
+  color: var(--sage-green);
+}
+
+.bg-blush {
+  background-color: var(--blush-pink);
+}
+
+.bg-ivory {
+  background-color: var(--ivory-white);
+}
+
+.bg-gold {
+  background-color: var(--gold);
+}
+
+.bg-sage {
+  background-color: var(--sage-green);
+}
+
+.bg-maroon {
+  background-color: var(--deep-maroon);
+}
+
+.border-gold {
+  border-color: var(--gold);
+}
+
+.border-blush {
+  border-color: var(--blush-pink);
+}

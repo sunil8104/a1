@@ -1,0 +1,25 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/pages/AdvancedAnalytics.tsx
+-rw-r--r-- 1 root root 28393 Sep 14 10:22 src/pages/AdvancedAnalytics.tsx
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && ls -la src/components/analytics/
+
+ls: cannot access 'src/components/analytics/': No such file or directory
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2580 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.08 kB │ gzip:   0.50 kB
+dist/assets/index-DoefYo0r.css   97.67 kB │ gzip:  15.38 kB
+dist/assets/index-C5loGrJO.js   748.92 kB │ gzip: 194.20 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 7.46s

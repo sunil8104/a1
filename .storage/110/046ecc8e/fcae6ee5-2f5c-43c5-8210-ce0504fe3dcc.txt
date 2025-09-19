@@ -1,0 +1,30 @@
+$ find . -name "*.tsx" -o -name "*.jsx" | grep -i landing
+$ find . -name "*.tsx" -o -name "*.jsx" | head -20
+
+./src/App.tsx
+./src/components/AIRecommendationEngine.tsx
+./src/components/AIVendorRecommendations.tsx
+./src/components/AdminAnalytics.tsx
+./src/components/AnalyticsDashboard.tsx
+./src/components/DesktopHeader.tsx
+./src/components/Navigation.tsx
+./src/components/VendorDashboard.tsx
+./src/components/admin/AdminDashboard.tsx
+./src/components/auth/LoginForm.tsx
+./src/components/auth/RegisterForm.tsx
+./src/components/client/CategoryFilter.tsx
+./src/components/client/ClientDashboard.tsx
+./src/components/client/EnhancedClientDashboard.tsx
+./src/components/client/EnhancedVendorCard.tsx
+./src/components/client/HeroSection.tsx
+./src/components/client/SearchFilters.tsx
+./src/components/client/VendorCard.tsx
+./src/components/layout/Header.tsx
+./src/components/layout/ModernHeader.tsx
+$ find . -name "*.tsx" | xargs grep -l "AI Vendors\|Analytics\|Bookings" | head -5
+
+./src/App.tsx
+./src/components/AIRecommendationEngine.tsx
+./src/components/AdminAnalytics.tsx
+./src/components/AnalyticsDashboard.tsx
+./src/components/DesktopHeader.tsx

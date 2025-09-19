@@ -1,0 +1,50 @@
+$ find . -name "*.tsx" -o -name "*.jsx" | grep -i landing
+$ find . -name "*.tsx" -o -name "*.jsx" | head -20
+
+./src/App.tsx
+./src/components/AIRecommendationEngine.tsx
+./src/components/AIVendorRecommendations.tsx
+./src/components/AdminAnalytics.tsx
+./src/components/AnalyticsDashboard.tsx
+./src/components/DesktopHeader.tsx
+./src/components/Navigation.tsx
+./src/components/VendorDashboard.tsx
+./src/components/admin/AdminDashboard.tsx
+./src/components/auth/LoginForm.tsx
+./src/components/auth/RegisterForm.tsx
+./src/components/client/CategoryFilter.tsx
+./src/components/client/ClientDashboard.tsx
+./src/components/client/EnhancedClientDashboard.tsx
+./src/components/client/EnhancedVendorCard.tsx
+./src/components/client/HeroSection.tsx
+./src/components/client/SearchFilters.tsx
+./src/components/client/VendorCard.tsx
+./src/components/layout/Header.tsx
+./src/components/layout/ModernHeader.tsx
+$ find . -name "*.tsx" | xargs grep -l "AI Vendors\|Analytics\|Bookings" | head -5
+
+./src/App.tsx
+./src/components/AIRecommendationEngine.tsx
+./src/components/AdminAnalytics.tsx
+./src/components/AnalyticsDashboard.tsx
+./src/components/DesktopHeader.tsx
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2584 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.08 kB │ gzip:   0.50 kB
+dist/assets/index-CgtBfFM-.css   93.97 kB │ gzip:  15.08 kB
+dist/assets/index-CkzClm6_.js   763.23 kB │ gzip: 195.93 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 7.32s

@@ -1,0 +1,53 @@
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 12 modules transformed.
+x Build failed in 1.63s
+error during build:
+[vite:esbuild] Transform failed with 1 error:
+/data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/src/pages/AdminDashboard.tsx:374:91: ERROR: The character ">" is not valid inside a JSX element
+file: /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/src/pages/AdminDashboard.tsx:374:91
+
+The character ">" is not valid inside a JSX element
+372|                        <div>
+373|                          <p className="font-medium text-yellow-800">Payment processing delay</p>
+374|                          <p className="text-sm text-yellow-600">23 transactions pending for >24h</p>
+   |                                                                                             ^
+375|                        </div>
+376|                      </div>
+
+    at failureErrorWithLog (/data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/esbuild@0.21.5/node_modules/esbuild/lib/main.js:1472:15)
+    at /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/esbuild@0.21.5/node_modules/esbuild/lib/main.js:755:50
+    at responseCallbacks.<computed> (/data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/esbuild@0.21.5/node_modules/esbuild/lib/main.js:622:9)
+    at handleIncomingPacket (/data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/esbuild@0.21.5/node_modules/esbuild/lib/main.js:677:12)
+    at Socket.readFromStdout (/data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui/node_modules/.pnpm/esbuild@0.21.5/node_modules/esbuild/lib/main.js:600:7)
+    at Socket.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:190:23)
+ ELIFECYCLE  Command failed with exit code 1.
+$ cd /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui && pnpm run build
+
+
+> shadcnui@ build /data/chats/976f1530a3784aef81d87599b61f3045/workspace/shadcn-ui
+> vite build
+
+vite v5.4.19 building for production...
+transforming...
+✓ 2574 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.08 kB │ gzip:   0.50 kB
+dist/assets/index-C16iNJlF.css   97.83 kB │ gzip:  15.31 kB
+dist/assets/index-DKzm7pws.js   666.79 kB │ gzip: 180.70 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 7.46s
